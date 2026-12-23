@@ -13,6 +13,8 @@ README lists the features; this file is only process.
 
 ## Process
 
+- Versions are written with a `v`: the changelog heading is `## v0.1.2 — date`, and the subject of the commit that makes
+  the version starts with it, `v0.1.2: what changed`.
 - Test headless first: `./build.sh && build/Ketcher.app/Contents/MacOS/KetcherApp --selftest`. It loads Ketcher in a
   window that is never shown and checks the bundle loads, Indigo's WASM parses a molecule, an external `fetch` is
   blocked, a blob download reaches disk, and the Edit menu's native copy/paste round-trips a structure (it briefly
